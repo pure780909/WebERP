@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"AC0301",setup(t){return(c,a)=>(o(),r(e,{code:"AC0301",title:"자금관리",module:"회계관리"}))}};export{l as default};

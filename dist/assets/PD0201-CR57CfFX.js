@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"PD0201",setup(t){return(c,a)=>(o(),r(e,{code:"PD0201",title:"작업지시",module:"생산관리"}))}};export{l as default};

@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"PD0301",setup(t){return(c,a)=>(o(),r(e,{code:"PD0301",title:"생산실적",module:"생산관리"}))}};export{l as default};

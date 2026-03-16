@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"AC0103",setup(t){return(c,a)=>(o(),r(e,{code:"AC0103",title:"전표승인",module:"회계관리"}))}};export{l as default};

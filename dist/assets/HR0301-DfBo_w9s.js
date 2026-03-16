@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"HR0301",setup(t){return(c,a)=>(o(),r(e,{code:"HR0301",title:"근태관리",module:"인사급여"}))}};export{l as default};

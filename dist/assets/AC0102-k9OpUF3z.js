@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"AC0102",setup(t){return(c,a)=>(o(),r(e,{code:"AC0102",title:"매입매출전표입력",module:"회계관리"}))}};export{l as default};

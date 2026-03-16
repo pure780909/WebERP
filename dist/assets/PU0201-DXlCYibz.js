@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"PU0201",setup(t){return(c,a)=>(o(),r(e,{code:"PU0201",title:"입고관리",module:"구매/자재"}))}};export{l as default};

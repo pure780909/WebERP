@@ -1,0 +1,1 @@
+import{S as e}from"./ScreenPlaceholder-BgDW2kk_.js";import{o,i as r}from"./index-BrMYvcix.js";const l={__name:"AC0104",setup(t){return(c,a)=>(o(),r(e,{code:"AC0104",title:"업무용승용차운행기록부",module:"회계관리"}))}};export{l as default};
